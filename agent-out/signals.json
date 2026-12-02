@@ -1,0 +1,225 @@
+{
+  "agent": {
+    "name": "Grand Filament",
+    "ens": "grand-filament.eth",
+    "ens_registered": false,
+    "ens_address": null
+  },
+  "generated_at": "2026-12-02T13:23:53.926Z",
+  "source": "DefiLlama https://api.llama.fi/protocols, fetched 2026-12-02T13:23:46.163Z",
+  "board_size": 191,
+  "watchlist_size": 40,
+  "watchlist_no_tvl": [
+    "opentrade",
+    "plume-vaults"
+  ],
+  "top_n": 10,
+  "baseline": false,
+  "uniswap_market": {
+    "tvl_usd": 2891567598.1144214,
+    "volume_24h_usd": 1821490134.11,
+    "volume_7d_usd": 10158600593.11,
+    "change_1d_pct": 1.7,
+    "chains": [
+      "Ethereum",
+      "Arbitrum",
+      "OP Mainnet",
+      "Polygon",
+      "Celo",
+      "ZKsync Era",
+      "Sei",
+      "Taiko",
+      "Scroll",
+      "Rootstock",
+      "Filecoin",
+      "Boba",
+      "Moonbeam",
+      "Manta",
+      "Mantle",
+      "Linea",
+      "BSC",
+      "Avalanche",
+      "Base",
+      "Zora",
+      "Blast",
+      "Polygon zkEVM",
+      "Gnosis",
+      "BOB",
+      "Lisk",
+      "Corn",
+      "Unichain",
+      "World Chain",
+      "Ink",
+      "Soneium",
+      "Hemi",
+      "Saga",
+      "LightLink",
+      "GOAT",
+      "XDC",
+      "Lens",
+      "Telos",
+      "Nibiru",
+      "Plasma",
+      "Monad",
+      "Etherlink",
+      "Sonic",
+      "X Layer",
+      "Robinhood Chain",
+      "Tempo",
+      "0G",
+      "MegaETH",
+      "Arc",
+      "Redbelly",
+      "Elysium"
+    ]
+  },
+  "uniswap_source": "DefiLlama DEX summary (api.llama.fi/summary/dexs/uniswap) + Dexscreener pairs (api.dexscreener.com); the official Uniswap Labs API needs a key, so the agent uses these public endpoints.",
+  "ens_source": "ENSldeas (api.ensideas.com/ens/resolve); the ENS subgraph on The Graph hosted service is dead.",
+  "signals": [
+    {
+      "id": "top-pick:sentora-curator",
+      "type": "top-pick",
+      "slug": "sentora-curator",
+      "name": "Sentora Curator",
+      "rank": 1,
+      "implied_value_usd": 846336976,
+      "tvl_usd": 2762217587.4631343,
+      "change_7d": 3.9213819844834887,
+      "reason": "Rank #1 on the live board with implied value $846,336,976.",
+      "action": "Top pick — follow the board's farm plan for Sentora Curator and hold the position."
+    },
+    {
+      "id": "top-pick:steakhouse-financial",
+      "type": "top-pick",
+      "slug": "steakhouse-financial",
+      "name": "Steakhouse Financial",
+      "rank": 2,
+      "implied_value_usd": 808173029,
+      "tvl_usd": 2486088313.7465124,
+      "change_7d": -3.7762813777416255,
+      "reason": "Rank #2 on the live board with implied value $808,173,029.",
+      "action": "Top pick — follow the board's farm plan for Steakhouse Financial and hold the position."
+    },
+    {
+      "id": "top-pick:gauntlet",
+      "type": "top-pick",
+      "slug": "gauntlet",
+      "name": "Gauntlet",
+      "rank": 3,
+      "implied_value_usd": 545463597,
+      "tvl_usd": 1602048947.2247598,
+      "change_7d": 2.3614799142501255,
+      "reason": "Rank #3 on the live board with implied value $545,463,597.",
+      "action": "Top pick — follow the board's farm plan for Gauntlet and hold the position.",
+      "ens": {
+        "name": "gauntlet.eth",
+        "address": "0x36F37f8571AFC3486d33Ee7b1C7F12C0211e9891",
+        "avatar": "https://metadata.ens.domains/mainnet/avatar/gauntlet.eth",
+        "registered": true
+      }
+    },
+    {
+      "id": "heating-up:tydro",
+      "type": "heating-up",
+      "slug": "tydro",
+      "name": "Tydro",
+      "rank": 7,
+      "implied_value_usd": 167328225,
+      "tvl_usd": 514166918.8572764,
+      "change_7d": 30.71313584256785,
+      "reason": "Seven-day growth +30.7% — heating up.",
+      "action": "Watch Tydro — momentum is building; add it to the watchlist and follow its farm plan.",
+      "ens": {
+        "name": "tydro.eth",
+        "address": "0x72F524ec9F3F74F42649cec293F9E6D1DAD1e50A",
+        "avatar": "https://metadata.ens.domains/mainnet/avatar/tydro.eth",
+        "registered": true
+      }
+    }
+  ],
+  "live_tokens": [
+    {
+      "slug": "bitway-earn",
+      "name": "Bitway Earn",
+      "mcap_usd": 2319769771.8526545,
+      "tvl_usd": 26671481.692160215,
+      "uniswap_pairs": []
+    },
+    {
+      "slug": "aave-v2",
+      "name": "Aave V2",
+      "mcap_usd": 1504790380.5418017,
+      "tvl_usd": 81945209.72884557,
+      "uniswap_pairs": [
+        {
+          "dex": "uniswap",
+          "chain": "ethereum",
+          "pair_address": "0x5aB53EE1d50eeF2C1DD3d5402789cd27bB52c1bB",
+          "price_usd": 97.57,
+          "liquidity_usd": 5177108.73,
+          "volume_24h_usd": 461895.57,
+          "price_change_24h_pct": 0.16,
+          "url": "https://dexscreener.com/ethereum/0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb"
+        },
+        {
+          "dex": "uniswap",
+          "chain": "ethereum",
+          "pair_address": "0x2187d779d9b173dd7202b38b54dca6eb04d1b32ca261980869195b5b9fa97ef8",
+          "price_usd": 97.45,
+          "liquidity_usd": 2419732.17,
+          "volume_24h_usd": 432285.37,
+          "price_change_24h_pct": -0.26,
+          "url": "https://dexscreener.com/ethereum/0x2187d779d9b173dd7202b38b54dca6eb04d1b32ca261980869195b5b9fa97ef8"
+        },
+        {
+          "dex": "uniswap",
+          "chain": "ethereum",
+          "pair_address": "0x1c60dc7ce348dc9f1e8992c027350acfda4ba66e2365aa87cbdd98c490185088",
+          "price_usd": 97.51,
+          "liquidity_usd": 2076611.46,
+          "volume_24h_usd": 325292.03,
+          "price_change_24h_pct": -0.11,
+          "url": "https://dexscreener.com/ethereum/0x1c60dc7ce348dc9f1e8992c027350acfda4ba66e2365aa87cbdd98c490185088"
+        }
+      ]
+    },
+    {
+      "slug": "mantle-bridge",
+      "name": "Mantle Bridge",
+      "mcap_usd": 1278986324.1893728,
+      "tvl_usd": 317724061.8245058,
+      "uniswap_pairs": [
+        {
+          "dex": "uniswap",
+          "chain": "ethereum",
+          "pair_address": "0x9Aac67dEeF711D438AD711Ae495B8CB43a6eE1A8",
+          "price_usd": 0.3861,
+          "liquidity_usd": 2726656.92,
+          "volume_24h_usd": 212613.81,
+          "price_change_24h_pct": -2.05,
+          "url": "https://dexscreener.com/ethereum/0x9aac67deef711d438ad711ae495b8cb43a6ee1a8"
+        },
+        {
+          "dex": "uniswap",
+          "chain": "ethereum",
+          "pair_address": "0xF4c5e0F4590b6679B3030d29A84857F226087FeF",
+          "price_usd": 0.3884,
+          "liquidity_usd": 12947.28,
+          "volume_24h_usd": 535.22,
+          "price_change_24h_pct": -0.32,
+          "url": "https://dexscreener.com/ethereum/0xf4c5e0f4590b6679b3030d29a84857f226087fef"
+        },
+        {
+          "dex": "uniswap",
+          "chain": "ethereum",
+          "pair_address": "0x334e89969C72bFAd2702f61D2844A091Fe63C4d0",
+          "price_usd": 0.3953,
+          "liquidity_usd": 1052.22,
+          "volume_24h_usd": 6.14,
+          "price_change_24h_pct": null,
+          "url": "https://dexscreener.com/ethereum/0x334e89969c72bfad2702f61d2844a091fe63c4d0"
+        }
+      ]
+    }
+  ]
+}

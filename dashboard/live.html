@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — live agent signals</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#signals">Skip to the signals</a>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <span class="radar-dot" aria-hidden="true"></span>
+      <div>
+        <h1>Token Radar — live</h1>
+        <p class="tagline">What the Grand Filament agent decided from the live market — and what it suggests doing.</p>
+      </div>
+    </div>
+    <div class="snapshot" id="snapshot-line">Loading the agent's latest feed…</div>
+  </div>
+</header>
+
+<main>
+  <section class="card" aria-label="Agent">
+    <p id="agent-line">The agent polls DefiLlama, re-scores the board with the radar's own model, and publishes signals. It reads data and publishes decisions only — no funds move, nothing is signed.</p>
+    <p><a href="index.html">← Back to the static board</a> · <a href="../agent-out/signals.html">Open the standalone signal page</a></p>
+  </section>
+
+  <section class="card" aria-label="Uniswap market">
+    <h2>Uniswap market</h2>
+    <p id="market-line">Loading…</p>
+  </section>
+
+  <section class="card" aria-label="Signals">
+    <h2 id="signals">Signals <span class="board-sub" id="signals-sub"></span></h2>
+    <div class="table-wrap">
+      <table id="signals-table">
+        <thead>
+          <tr>
+            <th class="num">#</th>
+            <th>Protocol</th>
+            <th>Signal</th>
+            <th class="num">Implied value</th>
+            <th class="num">TVL</th>
+            <th>Reason</th>
+            <th>Agent action</th>
+          </tr>
+        </thead>
+        <tbody id="signals-body"></tbody>
+      </table>
+    </div>
+    <p class="count" id="signals-count"></p>
+  </section>
+
+  <section class="card" aria-label="Live tokens">
+    <h2>Live tokens on Uniswap</h2>
+    <div class="table-wrap">
+      <table id="live-table">
+        <thead>
+          <tr>
+            <th>Token</th>
+            <th class="num">Market cap</th>
+            <th>Uniswap pairs</th>
+          </tr>
+        </thead>
+        <tbody id="live-body"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="live.js"></script>
+</body>
+</html>
