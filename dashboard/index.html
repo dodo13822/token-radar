@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar: pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#board">Skip to the board</a>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <span class="radar-dot" aria-hidden="true"></span>
+      <div>
+        <h1>Token Radar</h1>
+        <p class="tagline">Which pre-token protocol is worth farming next — and what to do about it.</p>
+      </div>
+    </div>
+    <div class="snapshot" id="snapshot-line">Loading the sealed snapshot…</div>
+  </div>
+</header>
+
+<main>
+  <section class="stats" id="stats" aria-label="Board summary"></section>
+
+  <section class="card model-card" id="model-card" aria-label="The value model">
+    <div class="model-head">
+      <h2>The value model <span class="model-version" id="model-version"></span></h2>
+      <p class="model-note">An implied value is this radar's own claim, never one make.fun makes. It follows only from the snapshot's own figures — TVL, seven-day growth, how long the protocol has run with no token recorded, and how many chains it runs on. No protocol name is ever special-cased.</p>
+    </div>
+    <div class="formula" id="formula"></div>
+    <div class="sandbox" id="sandbox">
+      <h3>Model sandbox — change a constant, re-rank the board</h3>
+      <div class="sliders" id="sliders"></div>
+      <p class="sandbox-note" id="sandbox-note"></p>
+    </div>
+  </section>
+
+  <section class="card controls" aria-label="Board controls">
+    <div class="control-row">
+      <label class="search">Search
+        <input id="q" type="search" placeholder="Name or slug, e.g. polymarket" autocomplete="off">
+      </label>
+      <label>Category
+        <select id="cat"></select>
+      </label>
+      <label>Chain
+        <select id="chain"></select>
+      </label>
+      <label>Status
+        <select id="status">
+          <option value="all">All rows</option>
+          <option value="watchlist">Watchlist only</option>
+          <option value="early">Early finds (below the floor)</option>
+          <option value="heating">Heating up (7d +25% or more)</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="implied">Implied value</option>
+          <option value="tvl">TVL</option>
+          <option value="growth">7-day growth</option>
+          <option value="age">Age (days listed)</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <p class="count" id="count"></p>
+  </section>
+
+  <section class="card board-card" aria-label="Ranked board">
+    <h2 id="board">The board <span class="board-sub" id="board-sub"></span></h2>
+    <div class="table-wrap">
+      <table id="board-table">
+        <thead>
+          <tr>
+            <th data-sort="rank" class="num">#</th>
+            <th data-sort="name">Protocol</th>
+            <th data-sort="tvl" class="num">TVL</th>
+            <th data-sort="growth" class="num">7-day</th>
+            <th data-sort="age" class="num">Age</th>
+            <th data-sort="implied" class="num">Implied value</th>
+            <th>Signals</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="board-body"></tbody>
+      </table>
+    </div>
+    <p class="empty" id="empty" hidden>No protocol matches this filter. Clear the search or pick another category.</p>
+  </section>
+
+  <section class="card detail-card" id="detail" aria-label="Protocol detail" hidden>
+    <div class="detail-head">
+      <h2 id="detail-title"></h2>
+      <button id="detail-close" type="button" aria-label="Close detail">×</button>
+    </div>
+    <div id="detail-body"></div>
+  </section>
+
+  <section class="card live-card" aria-label="Protocols whose token already trades">
+    <h2>Already trading — the market's own values</h2>
+    <p class="live-note">These protocols record a token, so the board does not rank them: their market cap is the market's own value, not a model's. They are here so the radar shows what it leaves out, and why.</p>
+    <div class="table-wrap">
+      <table id="live-table">
+        <thead>
+          <tr>
+            <th>Protocol</th>
+            <th class="num">TVL</th>
+            <th class="num">Market cap</th>
+            <th class="num">7-day</th>
+          </tr>
+        </thead>
+        <tbody id="live-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card method" aria-label="Method and caveats">
+    <h2>How to read this radar</h2>
+    <ul>
+      <li><strong>Pre-token means "records no token".</strong> A protocol is ranked when DefiLlama records no market cap, no CoinGecko id and no symbol for it. That is the list's own rule — it is never proof the protocol has no token, and a protocol on the list may still have one its record does not carry.</li>
+      <li><strong>The watchlist is the floor, never the ceiling.</strong> The snapshot's watchlist holds 40 protocols at or above $50,000,000 of TVL that record no token. The board ranks every one of them, plus every other pre-token protocol the rule allows — the early finds below the floor are the radar's reason to exist.</li>
+      <li><strong>Implied value is a claim, not a price.</strong> It is TVL times an assumed launch multiple, adjusted for growth, maturity and chain reach. Change the constants in the sandbox and the board re-ranks in front of you.</li>
+      <li><strong>Farm plans cost real money.</strong> Each plan states its capital, its gas and its time. Never pay to claim an airdrop, and claim only from a link the protocol itself publishes.</li>
+      <li><strong>Source.</strong> <span id="source-line"></span></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Token Radar — a dashboard built from a sealed DefiLlama snapshot. Implied values are this entry's own claims. Not financial advice.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
